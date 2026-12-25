@@ -1,5 +1,10 @@
 # Calling Clair from code
 
+In Python or JavaScript, prefer the SDK: `clair-sdk` on PyPI and npm. It has a
+typed method per endpoint, pages, retries and reports costs. See
+https://clair.im/docs/sdks. In other languages, or without a new dependency, use
+HTTP as below.
+
 - Origin `https://api.clair.im`. Every endpoint is a `GET` under `/v1/`.
 - Header `Authorization: Bearer <key>`. Keep the key in `CLAIR_API_KEY`, on the
   server. Never ship it in a browser or a mobile app.
