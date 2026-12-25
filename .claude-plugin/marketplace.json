@@ -1,0 +1,13 @@
+{
+  "name": "clair",
+  "owner": { "name": "Clair", "email": "hello@clair.im" },
+  "metadata": { "description": "The official Clair plugin: live web data for AI agents and workflows." },
+  "plugins": [
+    {
+      "name": "clair",
+      "source": "./",
+      "description": "Live web data for AI agents and workflows: Google, Amazon, LinkedIn, Instagram, jobs, reviews and news through one API.",
+      "category": "data"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "clair",
+  "version": "0.1.0",
+  "description": "Live web data for AI agents and workflows: Google, Amazon, LinkedIn, Instagram, jobs, reviews and news through one API.",
+  "author": { "name": "Clair", "email": "hello@clair.im", "url": "https://clair.im" },
+  "homepage": "https://clair.im/docs/mcp-server",
+  "repository": "https://github.com/clair-im/skills",
+  "license": "MIT",
+  "keywords": ["web-data", "search", "google-maps", "amazon", "linkedin", "social-media", "jobs", "reviews", "news", "mcp"]
+}

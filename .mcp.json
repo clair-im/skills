@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clair": {
+      "type": "http",
+      "url": "https://api.clair.im/mcp"
+    }
+  }
+}
