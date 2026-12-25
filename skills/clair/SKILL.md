@@ -34,7 +34,7 @@ A tool's name is the endpoint's path after `/v1/`, with `/` and `-` as `_`:
 | The task needs | Start with |
 | --- | --- |
 | Web results, facts, sources | `/v1/google-search`, then `/v1/scrape` on the pages that matter |
-| News on a topic | `/v1/google-news`; one publisher: `/v1/reuters/search`, `/v1/bloomberg/search`, `/v1/ap/search` |
+| News on a topic | `/v1/google-news`; one publisher: `/v1/bloomberg/search` and `/v1/ap/search` by topic, `/v1/reuters/search` by section or author |
 | Local businesses | `/v1/google-maps/search`; with emails: `/v1/google-maps/contacts` |
 | Products, prices, sellers | `/v1/amazon/search`, `/v1/amazon/product`, `/v1/amazon/offers` |
 | A company | `/v1/linkedin/company`, `/v1/contacts`, `/v1/trustpilot/reviews`, `/v1/glassdoor/companies` |
