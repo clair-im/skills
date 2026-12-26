@@ -6,9 +6,9 @@ Reddit search, subreddit posts, posts, and comment threads. Docs: https://clair.
 
 ## Search: `GET /v1/reddit/search`
 
-MCP tool: `reddit_search`. Usually 1 to 5 s.
+MCP tool: `reddit_search`. Usually 2 to 8 s.
 
-One page of posts matching q, searched as you wrote it (Reddit's spelling correction is off): about 7 across all of Reddit, 25 or more within a subreddit. sort and time order and narrow them as Reddit's own search does. next_cursor, sent back as cursor, opens the next page.
+One page of posts matching q, searched as you wrote it (Reddit's spelling correction is off): about 20, each with its title, author, score, and comment count. The results do not show a post's text or link: send post_id to Posts for those. sort and time order and narrow them as Reddit's own search does. next_cursor, sent back as cursor, opens the next page.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ One page of posts matching q, searched as you wrote it (Reddit's spelling correc
 
 Example: `GET /v1/reddit/search?q=espresso+machine`
 
-Returns: results[]: position, post_id, url, title, author, author_id, subreddit, published_at, score, comments_count, body, link_url, media, nsfw, and more.
+Returns: results[]: position, post_id, url, title, author, subreddit, published_at, score, comments_count, nsfw, and more; body and link_url are null in a search.
 
 ## Subreddit Posts: `GET /v1/reddit/subreddit`
 

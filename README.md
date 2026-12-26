@@ -9,7 +9,7 @@ of paid calls down.
 
 | Skill | Use it to |
 | --- | --- |
-| [`clair`](skills/clair/SKILL.md) | Get data from Google, Amazon, LinkedIn, Instagram and more, or write code that calls the Clair API. Includes a reference for all 87 endpoints. |
+| [`clair`](skills/clair/SKILL.md) | Get data from Google, Amazon, LinkedIn, Instagram and more, or write code that calls the Clair API. Includes a reference for all 83 endpoints. |
 | [`clair-lead-lists`](skills/clair-lead-lists/SKILL.md) | Build lists of businesses with phone numbers, websites and emails |
 | [`clair-company-research`](skills/clair-company-research/SKILL.md) | Write a company brief or compare competitors |
 | [`clair-amazon-research`](skills/clair-amazon-research/SKILL.md) | Compare products, prices, sellers and reviews |

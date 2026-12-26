@@ -63,14 +63,14 @@ Returns: hashtag {hashtag_id, name, url, description, videos_count, views_count}
 
 ## Search: `GET /v1/tiktok/search`
 
-MCP tool: `tiktok_search`. Usually 1 to 6 s.
+MCP tool: `tiktok_search`. Usually 4 to 10 s.
 
-One page of 20 to 30 videos matching q, by relevance, most liked, or newest. Each video is shaped as a Video result: its description, counts, cover, sound, and author. next_cursor, sent back as cursor, opens the next page.
+One page of up to 20 videos matching q, by relevance, most liked, or newest. Each video is shaped as a Video result: its description, counts as they are now, cover, sound, and author. The videos are ones search engines have indexed, so very new ones can be missing, and a search ends after about 100. sort orders the videos found, likes within each page. next_cursor, sent back as cursor, opens the next page.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
 | `q` | yes | A keyword or phrase. |
-| `sort` | no | `relevance`, `likes`, or `date`. Default relevance. |
+| `sort` | no | `relevance`, `likes` (within each page), or `date`. Default relevance. |
 | `cursor` | no | `next_cursor` from the previous response. Send it with the same other parameters. |
 
 Example: `GET /v1/tiktok/search?q=espresso`

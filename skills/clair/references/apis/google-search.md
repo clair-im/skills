@@ -6,9 +6,9 @@ Organic google.com/search results, paginated 10 at a time. Docs: https://clair.i
 
 ## Search Results: `GET /v1/google-search`
 
-MCP tool: `google_search`. Usually 6 to 21 s.
+MCP tool: `google_search`. Usually 6 to 25 s.
 
-One Google results page per request. Organic hits come with real destination URLs, source, date, and sitelinks. Page size is 10 organic results. next_cursor, sent back as cursor, opens the next 10 hits; page opens one directly (page 10 is start=90).
+One Google results page per request. Organic hits come with their address, source, date, and sitelinks. Page size is 10 organic results. next_cursor, sent back as cursor, opens the next 10 hits; page opens one directly. A search goes 3 pages deep, where Google stops showing results to visitors.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
@@ -18,7 +18,7 @@ One Google results page per request. Organic hits come with real destination URL
 | `when` | no | Google's time filter: `1h`, `1d`, `7d`, `1m`, or `1y` for results from the past hour, day, week, month, or year. |
 | `from` | no | Start of a custom date range, `YYYY-MM-DD`. Send from, to, or both, instead of when. |
 | `to` | no | End of a custom date range, `YYYY-MM-DD`. |
-| `page` | no | Page to open, 1 to 10. Default 1. Send `page` or `cursor`, not both. |
+| `page` | no | Page to open, 1 to 3. Default 1. Send `page` or `cursor`, not both. |
 | `cursor` | no | `next_cursor` from the previous response. Send it with the same other parameters. |
 
 Example: `GET /v1/google-search?q=albert+einstein&country=us&page=1`

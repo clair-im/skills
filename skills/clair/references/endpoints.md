@@ -83,9 +83,7 @@ The MCP tool is the path after `/v1/`, with `/` and `-` as `_`. Parameters and r
 - `/v1/instagram/posts`: An account's newest twelve posts, each with its likes, comments, date, and media.
 - `/v1/instagram/reels`: An account's newest twelve reels, with plays, likes, and comments.
 - `/v1/instagram/comments`: An Instagram post's or reel's comments, with their authors, likes, and reply counts.
-- `/v1/instagram/tagged`: Posts other accounts tagged an Instagram account in, with their engagement.
-- `/v1/instagram/search`: Instagram reels that match a keyword, with plays, likes, and the video file.
-- `/v1/instagram/contact`: The emails and phone numbers an Instagram account shows, with its website and bio links.
+- `/v1/instagram/search`: Instagram reels that match a keyword, with likes, comments, and the video file.
 
 ## [Facebook](apis/facebook.md)
 
@@ -115,11 +113,9 @@ The MCP tool is the path after `/v1/`, with `/` and `-` as `_`. Parameters and r
 
 - `/v1/twitter/search`: Posts on X that match a search, newest or top first, with their engagement.
 - `/v1/twitter/profile`: One X account: bio, followers, following, post count, and join date.
-- `/v1/twitter/posts`: An X account's posts, newest first, with or without its replies.
+- `/v1/twitter/posts`: An X account's posts, newest first, with their engagement.
 - `/v1/twitter/post`: One X post: text, author, media, and likes, reposts, replies, quotes, bookmarks, and views.
-- `/v1/twitter/replies`: The replies to an X post, with their authors and engagement.
-- `/v1/twitter/followers`: The accounts that follow an X account, newest first.
-- `/v1/twitter/following`: The accounts an X account follows, newest first.
+- `/v1/twitter/replies`: The first replies to an X post, with their authors and engagement.
 - `/v1/twitter/users`: X accounts that match a name or keyword.
 
 ## [Google Ads Transparency](apis/google-ads.md)

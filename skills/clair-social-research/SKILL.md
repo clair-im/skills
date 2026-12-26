@@ -46,6 +46,11 @@ so, do not summarise from the title.
 - Views mean different things on each site. Do not rank across sites by them.
 - Search shows what the site's ranking picked, not everything. Do not call it a
   representative sample.
+- Searches on X, TikTok and LinkedIn return posts that search engines have
+  indexed, so very new or little-seen ones can be missing. For the latest from
+  a known account, read the account's posts instead.
+- X shows only the first few replies under a post. `post.replies` on
+  `/v1/twitter/post` counts them all.
 - Work with themes and public creators. Do not build a profile of a private
   person from their posts.
 

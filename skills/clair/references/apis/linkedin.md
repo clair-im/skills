@@ -8,7 +8,7 @@ LinkedIn profiles, company pages and their posts, post search, job postings, and
 
 MCP tool: `linkedin_profile`. Usually 1 to 6 s.
 
-One profile: name, headline, about, location, photo, follower and connection counts, and the badges LinkedIn shows, with every role in experience[] (a current role has end_date null), education[], skills, certifications, and languages. Skills, certifications, the badges and profile_id are often empty or null: LinkedIn does not show them on every profile. Dates are as LinkedIn prints them, such as `Feb 2014` or `2000`. A profile that does not exist returns 404 and is not charged.
+One profile: name, headline, about, location, photo, follower and connection counts, with the roles in experience[] (a current role has end_date null), education[], skills, certifications, and languages. For about one person in four LinkedIn hides the work history and school names: experience[] is then empty. Skills and certifications are empty where the profile shows none, and profile_id, verified, premium, and hiring are always null. Dates are as LinkedIn prints them, such as `Feb 2014` or `2000`. A profile that does not exist returns 404 and is not charged.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
@@ -71,7 +71,7 @@ Returns: results[]: position, job_id, url, title, company, company_url, logo, lo
 
 MCP tool: `linkedin_posts`. Usually 3 to 18 s.
 
-One page of ten posts matching q, newest first, each with its author, text, reaction and comment counts. posted narrows them to the last hour, day, week, month, or year. next_cursor, sent back as cursor, opens the next page.
+One page of up to 25 posts matching q, newest first, each with its author, text, reaction and comment counts. The posts are ones search engines have indexed, so very new or little-seen posts can be missing. posted narrows them to the last hour, day, week, month, or year. next_cursor, sent back as cursor, opens the next page.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
@@ -87,12 +87,11 @@ Returns: results[]: position, post_id, url, text, published_at, author {name, ur
 
 MCP tool: `linkedin_company_posts`. Usually 1 to 5 s.
 
-A company page's posts, newest first, ten a page, with each post's text, date, author, and reaction and comment counts. Reposts name the original author. Pages after the first leave reaction and comment counts null. A company page that does not exist returns 404 and is not charged. next_cursor, sent back as cursor, opens the next page.
+A company page's newest ten or so posts, with each post's text, date, author, and reaction and comment counts. Reposts name the original author. There is no next page. A company page that does not exist returns 404 and is not charged.
 
 | Parameter | Required | Description |
 | --- | --- | --- |
 | `company` | yes | A company page URL such as `https://www.linkedin.com/company/stripe/`, or the name in it. |
-| `cursor` | no | `next_cursor` from the previous response. Send it with the same other parameters. |
 
 Example: `GET /v1/linkedin/company-posts?company=stripe`
 

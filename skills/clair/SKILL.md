@@ -45,7 +45,7 @@ A tool's name is the endpoint's path after `/v1/`, with `/` and `-` as `_`:
 | What AI answers say | `/v1/google-ai-overview`, `/v1/google-ai-mode` |
 | Any page as text | `/v1/scrape` with `format=markdown`; a site's pages: `/v1/map` |
 
-All 87 endpoints are in [references/endpoints.md](references/endpoints.md), and
+All 83 endpoints are in [references/endpoints.md](references/endpoints.md), and
 each API's parameters and fields are in `references/apis/<api>.md`. Read the
 one file you need. MCP tools already describe their own parameters.
 
